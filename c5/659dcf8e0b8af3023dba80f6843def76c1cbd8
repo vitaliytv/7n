@@ -1,0 +1,19 @@
+docs/superpowers/specs/7n-ontology-mvp.md
+  s_6adf973f784650::t_f198b18443ddcd 1-225
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.22",
+  "base_commit_sha": "c5659dcf8e0b8af3023dba80f6843def76c1cbd8",
+  "prompts": {},
+  "sessions": {
+    "s_6adf973f784650": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "67a049a1-808c-488d-a128-20b634bf23df",
+        "model": "unknown"
+      },
+      "human_author": "vitaliytv <v@nitra.ai>"
+    }
+  }
+}
